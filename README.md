@@ -1,4 +1,8 @@
-# Python Essentials
+<p align="center">
+  <img src="https://www.python.org/static/community_logos/python-logo-generic.svg" alt="Python" width="280">
+</p>
+
+<h1 align="center">Python Essentials</h1>
 
 <p align="center">
   <b>A structured collection of practice notebooks to build a strong foundation in core Python programming</b>
@@ -109,7 +113,20 @@ It shows:
 
 ## Author
 
-**Shivam Kumar**
-AI & Data Science | Cybersecurity
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="120" height="120" style="border-radius: 50%; border: 3px solid #e1e4e8;" alt="Shivam Kumar"/>
+</p>
 
-[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
+<p align="center">
+  <b>Shivam Kumar</b><br>
+  AI/ML Engineer • Cybersecurity Enthusiast<br>
+  Motihari, Bihar
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivamkumar98017">GitHub</a> •
+  <a href="https://www.instagram.com/shivamkumar98017/">Instagram</a> •
+  <a href="https://www.linkedin.com/in/shivam-kumar-b24677431/">LinkedIn</a> •
+  <a href="https://x.com/shivamk344007">X</a> •
+  <a href="mailto:shivamk34442@gmail.com">Email</a>
+</p>
