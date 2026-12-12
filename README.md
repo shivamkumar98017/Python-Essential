@@ -130,3 +130,24 @@ It shows:
   <a href="https://x.com/shivamk344007">X</a> •
   <a href="mailto:shivamk34442@gmail.com">Email</a>
 </p>
+
+
+## Suggested Practice Routine
+
+For each notebook:
+
+1. Read the concept and run the example cells.
+2. Predict the output before executing the code.
+3. Change input values and test edge cases.
+4. Solve the practice questions independently.
+5. Revisit difficult concepts and write a small example from memory.
+
+### Learning Outcomes
+
+The notebook sequence builds practical fluency with Python syntax, control flow, collections, strings, loops, and reusable functions. These fundamentals prepare the way for the more advanced topics in [Python for AI/ML Foundations](https://github.com/shivamkumar98017/py-aiml-foundations).
+
+### Next Steps
+
+- [Python for AI/ML Foundations](https://github.com/shivamkumar98017/py-aiml-foundations) — OOP, error handling, functional tools, file handling, and comprehensions.
+- [NumPy Playground](https://github.com/shivamkumar98017/numpy-playground) — numerical computing.
+- [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice) — working with tabular data.
