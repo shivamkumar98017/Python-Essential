@@ -113,6 +113,21 @@ It shows:
 
 ---
 
+## What I Practised & Learned
+
+The conditional-statements practice notebook applies Python decision-making to small input-driven problems. The exercises demonstrate:
+
+- Taking user input and converting values to integers.
+- Writing `if`, `elif`, and `else` decision structures.
+- Checking voting eligibility based on age.
+- Classifying numbers as even or odd, positive, negative, or zero.
+- Comparing two numbers and handling equal values.
+- Assigning grades from marks using multiple conditions.
+- Translating problem statements into clear conditions and output messages.
+- Testing the same logic with different input values.
+
+Together with the other notebooks, this practice supports the core Python foundation used in later repositories.
+
 ## Author
 
 <p align="center">
