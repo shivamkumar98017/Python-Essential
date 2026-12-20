@@ -127,11 +127,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-I started turning Python basics into small programs instead of only reading syntax. One exercise I worked through was an age-based voting eligibility check: take input, convert it to an integer, and use conditions to decide the result. I then applied the same thinking to even/odd checks, positive and negative numbers, comparing values, and assigning grades from marks.
+I used small input-driven problems to turn conditional statements into working programs. One example was checking voting eligibility from a user's age; I tested both an eligible and an ineligible input. I then reused the same decision-making pattern for even/odd checks, classifying positive, negative, and zero values, comparing two numbers, and assigning grades from marks.
 
-What stood out to me was that a problem often becomes much easier once I break it into three parts: **input, condition, and output**. Practising different values also helped me notice why edge cases—like equal numbers or zero—need to be considered.
+**What I understood:** A condition is not just a line of syntax. The order and coverage of conditions determine whether every possible input gets the right result. The divisibility exercise made this especially clear: checking “divisible by 3” before “divisible by both 3 and 5” can prevent the combined case from ever being reached. The BMI exercise also highlighted why boundary values such as 18.5, 24.9, and 29.9 need deliberate testing.
 
-These exercises gave me a practical starting point for writing logical, reusable Python code before moving into more advanced topics.
+**What challenged me:** Translating a word problem into conditions that do not overlap incorrectly. Testing only one normal value is not enough; equal numbers, zero, threshold values, and combined conditions can expose logic mistakes. This is an area I want to keep improving as I move from basic programs to larger problem-solving tasks.
 
 ## Author
 
