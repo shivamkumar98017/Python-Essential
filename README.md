@@ -113,6 +113,18 @@ It shows:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["Variables & Data Types"] --> B["Operators"]
+ B --> C["Conditional Statements"]
+ C --> D["Loops"]
+ D --> E["Nested Loops"]
+ E --> F["Lists, Slicing & Strings"]
+ F --> G["Functions"]
+```
+
 ## What I Practised & Learned
 
 The conditional-statements practice notebook applies Python decision-making to small input-driven problems. The exercises demonstrate:
