@@ -127,18 +127,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-The conditional-statements practice notebook applies Python decision-making to small input-driven problems. The exercises demonstrate:
+I started turning Python basics into small programs instead of only reading syntax. One exercise I worked through was an age-based voting eligibility check: take input, convert it to an integer, and use conditions to decide the result. I then applied the same thinking to even/odd checks, positive and negative numbers, comparing values, and assigning grades from marks.
 
-- Taking user input and converting values to integers.
-- Writing `if`, `elif`, and `else` decision structures.
-- Checking voting eligibility based on age.
-- Classifying numbers as even or odd, positive, negative, or zero.
-- Comparing two numbers and handling equal values.
-- Assigning grades from marks using multiple conditions.
-- Translating problem statements into clear conditions and output messages.
-- Testing the same logic with different input values.
+What stood out to me was that a problem often becomes much easier once I break it into three parts: **input, condition, and output**. Practising different values also helped me notice why edge cases—like equal numbers or zero—need to be considered.
 
-Together with the other notebooks, this practice supports the core Python foundation used in later repositories.
+These exercises gave me a practical starting point for writing logical, reusable Python code before moving into more advanced topics.
 
 ## Author
 
